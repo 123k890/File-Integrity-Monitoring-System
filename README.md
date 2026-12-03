@@ -34,6 +34,8 @@ File-Integrity-Monitoring-System/
 ├── .gitignore
 ├── security_report.txt
 └── README.md
+|__sample_files
+|__requriments.txt 
 
 Installation
 
