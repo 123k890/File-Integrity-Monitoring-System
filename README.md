@@ -47,7 +47,7 @@ git clone https://github.com/123k890/File-Integrity-Monitoring-System.git
 
 3. Install the required package:
 
-pip install python-dotenv
+pip install -r requirements.txt
 
 4. Configure your email credentials using a local ".env" file. Never upload this file to GitHub.
 
